@@ -1,6 +1,6 @@
 ---
 layout: post
-title: On Education, Fidelity, and Conventions
+title: On Education, Marriage, and Conventions
 subtitle: 
 tags: [Ramble]
 ---
